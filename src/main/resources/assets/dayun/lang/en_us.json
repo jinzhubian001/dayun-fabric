@@ -1,0 +1,12 @@
+{
+  "key.categories.dayun": "Dayun Heavy Minecart",
+  "key.dayun.forward": "Accelerate",
+  "key.dayun.backward": "Brake",
+  "key.dayun.left": "Turn Left",
+  "key.dayun.right": "Turn Right",
+  "key.dayun.jump": "Jump",
+  "key.dayun.nitro": "Nitro Boost (Redstone Dust)",
+  "entity.dayun.heavy_minecart": "Dayun Heavy Minecart",
+  "death.attack.dayun.ram": "%1$s was rammed by a Dayun Heavy Minecart",
+  "death.attack.dayun.ram.player": "%1$s was rammed by a Dayun Heavy Minecart driven by %2$s"
+}

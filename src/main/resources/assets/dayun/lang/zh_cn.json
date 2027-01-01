@@ -1,0 +1,12 @@
+{
+  "key.categories.dayun": "大运重型矿车",
+  "key.dayun.forward": "加速",
+  "key.dayun.backward": "刹车",
+  "key.dayun.left": "左转",
+  "key.dayun.right": "右转",
+  "key.dayun.jump": "跳跃",
+  "key.dayun.nitro": "氮气冲刺（消耗红石粉）",
+  "entity.dayun.heavy_minecart": "大运重型矿车",
+  "death.attack.dayun.ram": "%1$s 被大运重型矿车撞飞了",
+  "death.attack.dayun.ram.player": "%1$s 被 %2$s 驾驶的大运重型矿车撞飞了"
+}
